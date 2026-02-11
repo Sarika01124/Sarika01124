@@ -3,7 +3,7 @@
 <div align="center">
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&duration=4000&pause=1000&color=F875AA&center=true&vCenter=true&width=700&lines=✨+Sarika P;💻+Full Stack Developer;🚀+BCA;🌟+Open+to+Collaborations!;🎯+YOUR_TAGLINE" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&duration=4000&pause=1000&color=F875AA&center=true&vCenter=true&width=700&lines=✨+Sarika P;💻+Full Stack Developer;🚀+BCA;🌟+Open+to+Collaborations!;🎯+Full stack" />
 </h1>
 
 <div align="center">
@@ -47,7 +47,7 @@ Love building efficient applications and exploring AI/ML integration.
 ## 🛠️ Tech Stack & Skills
 
 ### 🔥 Programming Languages
-• python 
+• Python 
 • Language 2  
 • Language 3  
 
@@ -57,9 +57,9 @@ Love building efficient applications and exploring AI/ML integration.
 • Framework 3  
 
 ### 💅 Frontend
-• React / Vue / Angular  
-• HTML / CSS  
-• Tailwind / Bootstrap  
+• HTML/CSS
+• Javascript
+•  
 
 ### 🗄️ Databases
 • PostgreSQL  
@@ -134,8 +134,8 @@ I’m open to working on:
 
 ## 📬 Connect With Me
 
-📧 Email: YOUR_EMAIL  
-🔗 LinkedIn: YOUR_LINKEDIN_URL  
+📧 Email: sarikaprakash9986@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/sarika-sarika-13800b350  
 🌐 Portfolio: YOUR_PORTFOLIO_URL  
 
 ---
